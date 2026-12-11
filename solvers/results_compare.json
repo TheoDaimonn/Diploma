@@ -1,0 +1,11 @@
+{
+ "n_test": 9500,
+ "I_star": 164.94915774609416,
+ "I_teacher": 242.73927539637674,
+ "I_bc": 235.68338116397837,
+ "I_direct": 167.01400512858822,
+ "frac_bc_better_than_teacher": 0.6726315789473685,
+ "frac_direct_better_than_teacher": 1.0,
+ "time_bc_s": null,
+ "time_direct_s": 232.31028604507446
+}

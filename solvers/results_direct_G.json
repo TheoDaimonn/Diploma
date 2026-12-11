@@ -1,0 +1,57 @@
+{
+ "n_test": 9500,
+ "I_star": 164.94915774609416,
+ "I_teacher": 242.73927539637674,
+ "I_direct": 164.32967830164267,
+ "frac_direct_better_than_teacher": 1.0,
+ "frac_direct_below_star": 0.9951578947368421,
+ "time_direct_s": 10626.265585184097,
+ "config": {
+  "input_dim": 3,
+  "hidden_dim": 32,
+  "num_layers": 2,
+  "dropout": 0.0,
+  "mode": "incomplete",
+  "obs": [
+   "r",
+   "p"
+  ],
+  "n_steps": 100,
+  "u_scale": 200.0,
+  "epochs": 60000,
+  "batch_size": 256,
+  "lr": 0.001,
+  "seed": 0,
+  "patience": null,
+  "min_rel_delta": 0.005,
+  "best_epoch": 60000,
+  "direct": true,
+  "clip_norm": 1.0,
+  "lr_min": 1e-06,
+  "obs_norm": [
+   19.0,
+   10.0
+  ],
+  "train_box": [
+   [
+    23.0,
+    13.0,
+    13.0
+   ],
+   [
+    25.0,
+    15.0,
+    15.0
+   ]
+  ],
+  "loss_transform": null,
+  "log_epochs": 0,
+  "warmup": 1000,
+  "scale_final": [
+   225.27756804543273,
+   184.6573677925858,
+   4.944048304613492
+  ],
+  "stopped_epoch": 60000
+ }
+}

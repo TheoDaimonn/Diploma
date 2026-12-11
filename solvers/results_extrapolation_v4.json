@@ -1,0 +1,129 @@
+{
+ "n": 500,
+ "box_lo": [
+  20.0,
+  10.0,
+  10.0
+ ],
+ "box_hi": [
+  28.0,
+  18.0,
+  18.0
+ ],
+ "n_in_omega": 7,
+ "n_teacher_finite": 419,
+ "tail_threshold": "2*I*",
+ "results": {
+  "оптимум I*": {
+   "все точки": {
+    "n": 500,
+    "median_I": 164.98291470402768,
+    "median_gap": 0.0,
+    "median_gap_percent": 0.0,
+    "tail_fraction": 0.0
+   },
+   "внутри Omega": {
+    "n": 7,
+    "median_I": 168.2589466304025,
+    "median_gap": 0.0,
+    "median_gap_percent": 0.0,
+    "tail_fraction": 0.0
+   },
+   "вне Omega": {
+    "n": 493,
+    "median_I": 164.97354815684574,
+    "median_gap": 0.0,
+    "median_gap_percent": 0.0,
+    "tail_fraction": 0.0
+   }
+  },
+  "учитель": {
+   "все точки": {
+    "n": 419,
+    "median_I": 394.3877239063979,
+    "median_gap": 232.6918714769969,
+    "median_gap_percent": 143.90713675144752,
+    "tail_fraction": 0.6778042959427207
+   },
+   "внутри Omega": {
+    "n": 7,
+    "median_I": 241.37662912095914,
+    "median_gap": 73.11768249055663,
+    "median_gap_percent": 43.455450039852494,
+    "tail_fraction": 0.0
+   },
+   "вне Omega": {
+    "n": 412,
+    "median_I": 395.76685585300936,
+    "median_gap": 234.6135649031309,
+    "median_gap_percent": 145.58409792332438,
+    "tail_fraction": 0.6893203883495146
+   }
+  },
+  "ученик прямой": {
+   "все точки": {
+    "n": 500,
+    "median_I": 195.73771461174945,
+    "median_gap": 30.754799907721775,
+    "median_gap_percent": 18.641202916613867,
+    "tail_fraction": 0.0
+   },
+   "внутри Omega": {
+    "n": 7,
+    "median_I": 198.19447160328187,
+    "median_gap": 29.935524972879364,
+    "median_gap_percent": 17.79134219747359,
+    "tail_fraction": 0.0
+   },
+   "вне Omega": {
+    "n": 493,
+    "median_I": 195.7327192606561,
+    "median_gap": 30.75917110381036,
+    "median_gap_percent": 18.644910925093647,
+    "tail_fraction": 0.0
+   }
+  }
+ },
+ "config": {
+  "input_dim": 3,
+  "hidden_dim": 32,
+  "num_layers": 2,
+  "dropout": 0.0,
+  "mode": "incomplete",
+  "obs": [
+   "r",
+   "p"
+  ],
+  "n_steps": 100,
+  "u_scale": 1000.0,
+  "epochs": 60000,
+  "batch_size": 64,
+  "lr": 0.001,
+  "seed": 0,
+  "patience": 10,
+  "min_rel_delta": 0.005,
+  "best_epoch": 21000,
+  "direct": true,
+  "clip_norm": 1.0,
+  "lr_min": 1e-05,
+  "obs_norm": [
+   19.0,
+   10.0
+  ],
+  "train_box": [
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    40.0,
+    40.0,
+    40.0
+   ]
+  ],
+  "loss_transform": "log",
+  "log_epochs": 60000,
+  "stopped_epoch": 26000
+ }
+}

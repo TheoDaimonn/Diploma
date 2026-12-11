@@ -1,0 +1,30 @@
+{
+ "n_unseen": 9500,
+ "I_teacher": 242.73927539637674,
+ "I_student": 235.68338116397837,
+ "abs_gap": 11.975441660167538,
+ "I_star": 164.94915774609416,
+ "gap_teacher_to_star": 77.79011765028261,
+ "gap_student_to_star": 70.7342234178842,
+ "config": {
+  "input_dim": 3,
+  "hidden_dim": 32,
+  "num_layers": 2,
+  "dropout": 0.1,
+  "mode": "incomplete",
+  "obs": [
+   "r",
+   "p"
+  ],
+  "n_steps": 100,
+  "u_scale": 200.0,
+  "epochs": 8000,
+  "batch_size": 64,
+  "lr": 0.001,
+  "seed": 0,
+  "patience": 4,
+  "min_rel_delta": 0.005,
+  "best_epoch": 2500,
+  "stopped_epoch": 4500
+ }
+}

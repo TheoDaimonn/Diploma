@@ -1,0 +1,110 @@
+{
+ "n": 500,
+ "box_lo": [
+  20.0,
+  10.0,
+  10.0
+ ],
+ "box_hi": [
+  28.0,
+  18.0,
+  18.0
+ ],
+ "n_in_omega": 7,
+ "n_teacher_finite": 419,
+ "tail_threshold": "2*I*",
+ "results": {
+  "оптимум I*": {
+   "все точки": {
+    "n": 500,
+    "median_I": 164.98291470402768,
+    "median_gap": 0.0,
+    "median_gap_percent": 0.0,
+    "tail_fraction": 0.0
+   },
+   "внутри Omega": {
+    "n": 7,
+    "median_I": 168.2589466304025,
+    "median_gap": 0.0,
+    "median_gap_percent": 0.0,
+    "tail_fraction": 0.0
+   },
+   "вне Omega": {
+    "n": 493,
+    "median_I": 164.97354815684574,
+    "median_gap": 0.0,
+    "median_gap_percent": 0.0,
+    "tail_fraction": 0.0
+   }
+  },
+  "учитель": {
+   "все точки": {
+    "n": 419,
+    "median_I": 394.3877239063979,
+    "median_gap": 232.6918714769969,
+    "median_gap_percent": 143.90713675144752,
+    "tail_fraction": 0.6778042959427207
+   },
+   "внутри Omega": {
+    "n": 7,
+    "median_I": 241.37662912095914,
+    "median_gap": 73.11768249055663,
+    "median_gap_percent": 43.455450039852494,
+    "tail_fraction": 0.0
+   },
+   "вне Omega": {
+    "n": 412,
+    "median_I": 395.76685585300936,
+    "median_gap": 234.6135649031309,
+    "median_gap_percent": 145.58409792332438,
+    "tail_fraction": 0.6893203883495146
+   }
+  },
+  "ученик BC": {
+   "все точки": {
+    "n": 500,
+    "median_I": 246.43673893088072,
+    "median_gap": 81.45382422685304,
+    "median_gap_percent": 49.37106631494403,
+    "tail_fraction": 0.218
+   },
+   "внутри Omega": {
+    "n": 7,
+    "median_I": 231.60269943030954,
+    "median_gap": 63.34375279990704,
+    "median_gap_percent": 37.64658823108401,
+    "tail_fraction": 0.0
+   },
+   "вне Omega": {
+    "n": 493,
+    "median_I": 246.9754512449302,
+    "median_gap": 82.00190308808448,
+    "median_gap_percent": 49.706091676056204,
+    "tail_fraction": 0.2210953346855984
+   }
+  },
+  "ученик прямой": {
+   "все точки": {
+    "n": 500,
+    "median_I": 174.71309042366693,
+    "median_gap": 9.730175719639249,
+    "median_gap_percent": 5.897686882968924,
+    "tail_fraction": 0.052
+   },
+   "внутри Omega": {
+    "n": 7,
+    "median_I": 170.24595244031107,
+    "median_gap": 1.9870058099085668,
+    "median_gap_percent": 1.1809213415992805,
+    "tail_fraction": 0.0
+   },
+   "вне Omega": {
+    "n": 493,
+    "median_I": 174.91038715760652,
+    "median_gap": 9.936839000760784,
+    "median_gap_percent": 6.023292286417643,
+    "tail_fraction": 0.05273833671399594
+   }
+  }
+ }
+}

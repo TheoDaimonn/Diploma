@@ -1,0 +1,76 @@
+{
+  "environment": "env1 (угловое движение спутника, неполная информация z=(r,p))",
+  "test_set": {
+    "name": "X_unseen",
+    "description": "9500 равномерных стартов из Omega, которых метаэвристика не видела (make_point_sets, n_total=10000, n_meta=500, seed=0)",
+    "n": 9500
+  },
+  "criterion": "I = int_0^1 (|u1|+|u2|+|u3|) dt + 10^3 (p^2(1)+q^2(1)+r^2(1)), среднее по выборке",
+  "reference_optimum": {
+    "method": "разомкнутый оптимум на каждом старте: L-BFGS-B, 3 перезапуска, 100 шагов по времени, |u_j| <= 1000",
+    "I_star_mean_test": 164.94915774609416,
+    "n": 9500,
+    "note": "численная оценка, локальный оптимизатор; не гарантированный глобальный минимум"
+  },
+  "metaheuristic_grid27_earlier": {
+    "zero_control_I_mean_grid27": 968888.9,
+    "teacher_full_L400_I_mean_grid27": 252.4,
+    "teacher_incomplete_L400_I_mean_grid27": 287.9,
+    "source": "thesis section 4 (docs/vkr.tex), ранние прогоны, другой бюджет"
+  },
+  "warnings": [
+    "Блок superseded_run_1 относится к старому чекпоинту учителя и старому лоссу, не использовать в таблице.",
+    "Учитель в current_run переобучен 17.10 (teacher_incomplete_L2000.npz); его I на X_meta 242.23 отличается от эталона 327.6 из старого прогона."
+  ],
+  "superseded_run_1": {
+    "note": "прогон с лоссом |I_T - I_bc| и без early stopping; учитель из старого чекпоинта не воспроизводился",
+    "models": {
+      "metaheuristic_teacher_incomplete_L2000": {
+        "description": "MAMRS, неполная информация z=(r,p), L=2000, обучение на X_meta (500 стартов)",
+        "I_mean_train_X_meta": 327.6,
+        "I_mean_test": 330.02765636176315,
+        "gap_to_optimum_mean": 165.078498615669,
+        "source": "вывод ячейки overnight09/testeval10 в bc-train.ipynb"
+      },
+      "bc_gru_student": {
+        "description": "BC-ученик MultiLayerGRU(32, 2 слоя), обучен на учителе, 2000 эпох, батч 64",
+        "I_mean_test": 292.73442953607173,
+        "gap_to_optimum_mean": 127.78527178997757,
+        "mean_abs_gap_to_teacher_test": 37.29322682569139,
+        "source": "вывод ячейки testeval10 в bc-train.ipynb; results_overnight.json"
+      }
+    }
+  },
+  "current_run": {
+    "note": "bc_gru_v2.pt, лосс mean max(0, I_bc - I_T), 8000 эпох, early stopping (patience=4, min_rel_delta=0.005), лучшая эпоха 2500, остановка на 4500",
+    "teacher_I_mean_X_meta": 242.23,
+    "test_set": {
+      "name": "X_unseen",
+      "n": 9500
+    },
+    "I_star_mean_test": 164.94915774609416,
+    "metaheuristic_teacher_incomplete_L2000": {
+      "I_mean_test": 242.73927539637674,
+      "gap_to_optimum_mean": 77.79011765028261,
+      "gap_to_optimum_percent": 47.16005750694693
+    },
+    "bc_gru_student": {
+      "I_mean_test": 235.68338116397837,
+      "gap_to_optimum_mean": 70.7342234178842,
+      "gap_to_optimum_percent": 42.88243988900217,
+      "mean_abs_gap_to_teacher_test": 11.975441660167538
+    },
+    "source": "solvers/results_v2.json, вывод ячеек testeval10 и teacherfix12 в bc-train.ipynb"
+  },
+  "literature_panteleev_lobanov_2021": {
+    "source": "Algorithms 2021, 14, 332, doi:10.3390/a14110332, Tables 1-5",
+    "incomplete_info_d27_Bmax1000_M15_R8e-5": {
+      "z=(r,p)": 167.1622,
+      "z=(p,q)": 236.1635,
+      "z=(r,q)": 351.7748
+    },
+    "full_info_d27_Bmax1000_M30_R8e-9": 98.8108,
+    "note_full_info_inconsistent": "98.8108 несовместимо с моделью статьи: int|u1| >= 6|p(1)-p(0)|, при p0=24 вклад u1 >= ~144",
+    "note_mini_batch_trend": "Table 1 (z=(r,p)): d=1 2970.9487, d=10 315.6251, d=20 256.9266, d=27 167.1622"
+  }
+}

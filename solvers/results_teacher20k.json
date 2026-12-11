@@ -1,0 +1,10 @@
+{
+ "n_train": 20000,
+ "I_train": 211.1056197402691,
+ "I_teacher_test": 211.0937261546738,
+ "I_star": 164.94915774609416,
+ "gap_to_star": 46.14456840857963,
+ "gap_to_star_percent": 27.975025176915338,
+ "n_test": 9500,
+ "train_time_s": null
+}
